@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Piedra, Papel, Tijera, Lagarto y Spock</title>
+  <link rel="stylesheet" href="/public/css/styles.css">
+</head>
+<body>
+  <h1>Elige tu jugada</h1>
+  <div id="choices">
+    <img src="/public/imagen/piedra.png"   alt="Piedra"   data-choice="piedra">
+    <img src="/public/imagen/papel.png"  alt="Papel"    data-choice="papel">
+    <img src="/public/imagen/tijeras.png" alt="Tijera"  data-choice="tijeras">
+    <img src="/public/imagen/lagarto.png" alt="Lagarto"  data-choice="lagarto">
+    <img src="/public/imagen/spock.png"  alt="Spock"     data-choice="spock">
+  </div>
+
+  <div id="selections">
+    <div>
+      <h2>Tu elegiste:</h2>
+      <div id="player-selection"></div>
+    </div>
+    <div>
+      <h2>La máquina eligió:</h2>
+      <div id="computer-selection"></div>
+    </div>
+  </div>
+
+  <h2 id="result"></h2>
+  
+
+  <script src="/public/js/juego.js"></script>
+</body>
+</html>
